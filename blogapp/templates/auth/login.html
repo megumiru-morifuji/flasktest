@@ -1,0 +1,10 @@
+{% extends 'layout.html' %}
+{% block title %}ログイン{% endblock %} 
+{% block content %}
+<form action="" method="post">
+    <p>ユーザー名：<input type="text" name="username" required></p>
+    <p>パスワード：<input type="password" name="password" required></p>
+    <p><input type="submit" value="ログイン"></p>
+</form>
+<a href="{{url_for('auth.register')}}">新規登録はこちら</a>
+{% endblock %}

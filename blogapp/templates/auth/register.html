@@ -1,0 +1,12 @@
+{% extends 'layout.html' %}
+{% block title %}ユーザーの登録{% endblock %}
+{% block content %}
+<h1>ユーザーの登録</h1>
+<form method="post">
+    <p>ユーザー名：<input type="text" name="username" required></p>
+    <p>パスワード：<input type="text" name="password" required></p>
+    <p>email：<input type="text" name="email" required></p>
+    <p><input type="submit" value="登録"></p>
+
+</form>
+{% endblock %}

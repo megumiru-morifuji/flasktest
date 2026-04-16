@@ -1,0 +1,15 @@
+{% extends 'layout.html' %}
+
+{% block title %}記事一覧{% endblock %}
+
+{% block content%}
+    <h1>投稿一覧</h1>
+    <a href="{{url_for('blog.new_post')}}">新規投稿</a>
+    <hr>
+    {% for post in posts %}
+    <h2><a href="{{url_for('blog.post_detail',post_id=post.id)}}">{{post.title}}</a></h2>
+    {% else %}
+    <p>まだ投稿はありません</p>
+    {% endfor %}
+
+{% endblock %}
